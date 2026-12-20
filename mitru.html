@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mitru’s Auto — Tractări, Vulcanizări și Reparații Auto Non-Stop</title>
+  <meta name="description" content="Mitru’s Auto: tractări, vulcanizare și reparații auto la hală. Program Non-Stop 24/7, Baia Mare." />
+  <meta name="theme-color" content="#08080A" />
+
+  <!-- Google Fonts: Barlow (titluri) + IBM Plex Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS prin CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#08080A',
+            surface: '#121215',
+            surface2: '#16161A',
+            line: '#26262B',
+            soft: '#F4F4F5',
+            muted: '#A1A1AA',
+            accent: '#FDE68A',
+            accenthover: '#FCD34D'
+          },
+          fontFamily: {
+            display: ['Barlow', 'sans-serif'],
+            body: ['"IBM Plex Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+    body { background: #08080A; color: #F4F4F5; font-family: 'IBM Plex Sans', sans-serif; }
+    h1, h2, h3, .font-display { font-family: 'Barlow', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-bg text-soft font-body antialiased">
+
+  <!-- ===================== HEADER (sticky) ===================== -->
+  <header class="sticky top-0 z-50 bg-bg/90 backdrop-blur border-b border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+
+      <!-- Stânga: Logo + nume -->
+      <a href="#" class="flex items-center gap-3">
+        <!-- ÎNLOCUIEȘTE AICI: schimbă numele fișierului logo-ului (ex: ./logo.jpg sau ./logo.png) -->
+        <img src="./logo.jpg" alt="Logo Mitru’s Auto"
+             class="w-14 h-14 rounded-xl object-cover bg-[#F4F1EA] border border-amber-200/60" />
+        <span class="font-display font-bold text-xl text-white tracking-tight">Mitru’s Auto</span>
+      </a>
+
+      <!-- Centru: navigare (desktop) -->
+      <nav class="hidden md:flex items-center gap-10 text-sm font-medium text-muted">
+        <a href="#servicii" class="hover:text-accent transition-colors">Servicii</a>
+        <a href="#recenzii" class="hover:text-accent transition-colors">Recenzii</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </nav>
+
+      <!-- Dreapta: CTA + hamburger -->
+      <div class="flex items-center gap-3">
+        <!-- ÎNLOCUIEȘTE AICI: numărul de telefon (tel:0700000000) -->
+        <a href="tel:0700000000"
+           class="inline-flex items-center gap-2 bg-accent hover:bg-accenthover text-bg font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+          <span class="hidden sm:inline">Sună Non-Stop</span>
+          <span class="sm:hidden">Sună</span>
+        </a>
+        <button id="menu-btn" type="button" aria-label="Deschide meniul" aria-expanded="false"
+                class="md:hidden p-2 rounded-lg border border-line text-white hover:border-accent transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Meniu mobil -->
+    <nav id="mobile-menu" class="hidden md:hidden border-t border-line bg-bg">
+      <div class="px-4 py-4 flex flex-col gap-1 text-muted font-medium">
+        <a href="#servicii" class="py-3 hover:text-accent">Servicii</a>
+        <a href="#recenzii" class="py-3 hover:text-accent">Recenzii</a>
+        <a href="#contact" class="py-3 hover:text-accent">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28 pb-24 sm:pb-32">
+      <div class="max-w-4xl">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2.5 border border-line bg-surface rounded-full px-4 py-1.5 text-sm text-accent font-medium">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+          </span>
+          Program Non-Stop 24/7
+        </div>
+
+        <!-- H1 -->
+        <h1 class="mt-8 font-display font-extrabold text-white text-5xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
+          Tractări, Vulcanizări și Reparații Auto
+        </h1>
+
+        <!-- Motto (fără ghilimele) -->
+        <p class="mt-6 font-display font-bold text-2xl sm:text-3xl text-accent">
+          La necaz, noi ți-o tragem bine!
+        </p>
+
+        <!-- Subtitlu -->
+        <p class="mt-6 text-lg text-muted max-w-2xl leading-relaxed">
+          Intervenții rapide și serioase la orice oră din zi sau din noapte, vulcanizare completă și reparații la hală cu piese aduse pe comandă.
+        </p>
+
+        <!-- CTA -->
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="tel:0700000000"
+             class="inline-flex justify-center items-center bg-accent hover:bg-accenthover text-bg font-semibold px-7 py-3.5 rounded-lg transition-colors">
+            Sună acum
+          </a>
+          <a href="#servicii"
+             class="inline-flex justify-center items-center border border-line text-white hover:text-accent hover:border-accent font-semibold px-7 py-3.5 rounded-lg transition-colors">
+            Vezi serviciile ↓
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICII ===================== -->
+    <section id="servicii" class="max-w-6xl mx-auto px-4 sm:px-6 pb-24 sm:pb-32">
+      <div class="mb-12">
+        <p class="text-accent text-sm font-semibold uppercase tracking-widest">Servicii</p>
+        <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl">Tot ce are nevoie mașina ta</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- Coloana 1: Vulcanizare -->
+        <div class="bg-surface border border-line rounded-2xl p-8">
+          <h3 class="font-display font-bold text-2xl text-white">Vulcanizare</h3>
+          <ul class="mt-6 space-y-4 text-muted">
+            <li class="flex gap-3"><span class="text-accent">✓</span> Schimb și montaj anvelope</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Echilibrare roți</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Reparații pene (petice / vulcanizare la rece și cald)</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Înlocuire valve</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Verificare și reglare presiune</li>
+          </ul>
+        </div>
+
+        <!-- Coloana 2: Hală Auto & Climatizare -->
+        <div class="bg-surface2 border border-line rounded-2xl p-8">
+          <h3 class="font-display font-bold text-2xl text-white">Hală Auto &amp; Climatizare</h3>
+          <ul class="mt-6 space-y-4 text-muted">
+            <li class="flex gap-3"><span class="text-accent">✓</span> Revizii periodice (schimb ulei și filtre)</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Sistem de frânare (plăcuțe, discuri, etrieri)</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Suspensie, direcție și articulații</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Diagnoză auto computerizată</li>
+            <li class="flex gap-3"><span class="text-accent">✓</span> Service și încărcare climatizare (freon și verificări AC)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Banner: Piese la comandă -->
+      <div class="mt-6 sm:mt-8 border border-amber-200/40 bg-surface rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
+        <h3 class="font-display font-bold text-xl text-accent whitespace-nowrap">Piese la comandă</h3>
+        <p class="text-muted">Înlocuim orice piesă auto adusă pe comandă, rapid și corect.</p>
+      </div>
+    </section>
+
+    <!-- ===================== RECENZII ===================== -->
+    <section id="recenzii" class="max-w-6xl mx-auto px-4 sm:px-6 pb-24 sm:pb-32">
+      <div class="mb-12 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-accent text-sm font-semibold uppercase tracking-widest">Recenzii</p>
+          <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl">Ce spun clienții</h2>
+        </div>
+        <p class="font-display font-bold text-3xl text-accent">5.0 ★</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-surface border border-line rounded-2xl p-8 flex flex-col">
+          <div class="text-accent tracking-widest" aria-label="5 stele">★★★★★</div>
+          <p class="mt-4 text-soft leading-relaxed">„Am rămas cu o pană la 3 dimineața. Au venit repede și în 20 de minute eram din nou pe drum. Oameni serioși.”</p>
+          <p class="mt-6 text-sm text-muted">— Andrei M. · <span class="text-accent">Vulcanizare Non-Stop</span></p>
+        </article>
+        <article class="bg-surface border border-line rounded-2xl p-8 flex flex-col">
+          <div class="text-accent tracking-widest" aria-label="5 stele">★★★★★</div>
+          <p class="mt-4 text-soft leading-relaxed">„Mi-au schimbat plăcuțele și discurile cu piese aduse pe comandă. Lucru curat, preț corect și termen respectat.”</p>
+          <p class="mt-6 text-sm text-muted">— Ionuț P. · <span class="text-accent">Hală Auto</span></p>
+        </article>
+        <article class="bg-surface border border-line rounded-2xl p-8 flex flex-col">
+          <div class="text-accent tracking-widest" aria-label="5 stele">★★★★★</div>
+          <p class="mt-4 text-soft leading-relaxed">„Aerul condiționat nu mai răcea deloc. Au verificat instalația, au încărcat cu freon și acum merge impecabil.”</p>
+          <p class="mt-6 text-sm text-muted">— Maria T. · <span class="text-accent">Climatizare &amp; AC</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 pb-24 sm:pb-32">
+      <div class="mb-12">
+        <p class="text-accent text-sm font-semibold uppercase tracking-widest">Contact</p>
+        <h2 class="mt-3 font-display font-bold text-white text-3xl sm:text-4xl">Suntem aici oricând</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- Stânga: date de contact -->
+        <div class="bg-surface border border-line rounded-2xl p-8 flex flex-col">
+          <dl class="space-y-6">
+            <div>
+              <dt class="text-sm text-muted">Telefon Non-Stop</dt>
+              <!-- ÎNLOCUIEȘTE AICI: numărul de telefon (text afișat + link tel:) -->
+              <dd class="mt-1"><a href="tel:0700000000" class="font-display font-bold text-2xl text-white hover:text-accent transition-colors">07xx xxx xxx</a></dd>
+            </div>
+            <div>
+              <dt class="text-sm text-muted">Program</dt>
+              <dd class="mt-1 text-white font-medium">Luni – Duminică, Non-Stop 24/7</dd>
+            </div>
+            <div>
+              <dt class="text-sm text-muted">Adresă atelier</dt>
+              <!-- ÎNLOCUIEȘTE AICI: adresa atelierului -->
+              <dd class="mt-1 text-white font-medium">Str. Exemplu nr. 10, Baia Mare, Maramureș</dd>
+            </div>
+          </dl>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="tel:0700000000"
+               class="inline-flex justify-center items-center bg-accent hover:bg-accenthover text-bg font-semibold px-6 py-3 rounded-lg transition-colors">
+              Apelează Non-Stop
+            </a>
+            <!-- ÎNLOCUIEȘTE AICI: linkul WhatsApp (https://wa.me/40700000000) -->
+            <a href="https://wa.me/40700000000" target="_blank" rel="noopener"
+               class="inline-flex justify-center items-center border border-line text-white hover:text-accent hover:border-accent font-semibold px-6 py-3 rounded-lg transition-colors">
+              WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Dreapta: card locație cu hartă stilizată SVG -->
+        <div class="relative overflow-hidden bg-surface2 border border-line rounded-2xl min-h-[320px] flex items-end">
+          <svg class="absolute inset-0 w-full h-full" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="320" fill="#0C0C0F"/>
+            <g stroke="#26262B" stroke-width="2" fill="none">
+              <path d="M-10 70 L410 40"/>
+              <path d="M-10 160 L410 190"/>
+              <path d="M-10 260 L410 240"/>
+              <path d="M70 -10 L100 330"/>
+              <path d="M200 -10 L180 330"/>
+              <path d="M320 -10 L350 330"/>
+              <path d="M-10 20 Q150 120 410 110" stroke-width="3"/>
+            </g>
+            <g stroke="#1B1B20" stroke-width="1" fill="none">
+              <path d="M-10 115 L410 115"/><path d="M-10 215 L410 215"/>
+              <path d="M135 -10 L140 330"/><path d="M260 -10 L265 330"/>
+            </g>
+            <!-- Cerc + pin -->
+            <circle cx="200" cy="130" r="48" fill="#FDE68A" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.5"/>
+            <path d="M200 148 C188 130 184 124 184 114 a16 16 0 1 1 32 0 c0 10 -4 16 -16 34z" fill="#FDE68A"/>
+            <circle cx="200" cy="114" r="6" fill="#08080A"/>
+          </svg>
+
+          <div class="relative p-8 w-full bg-gradient-to-t from-surface2 via-surface2/80 to-transparent pt-20">
+            <p class="font-display font-bold text-xl text-white">Mitru’s Auto</p>
+            <p class="text-muted text-sm mt-1">Str. Exemplu nr. 10, Baia Mare</p>
+            <!-- ÎNLOCUIEȘTE AICI: linkul Google Maps al atelierului -->
+            <a href="https://www.google.com/maps/search/?api=1&query=Baia+Mare" target="_blank" rel="noopener"
+               class="mt-5 inline-flex items-center border border-accent/60 text-accent hover:bg-accent hover:text-bg font-semibold px-5 py-2.5 rounded-lg transition-colors">
+              Deschide în Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="border-t border-line">
+    <p class="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-center text-sm text-muted">
+      © 2026 Mitru’s Auto — Tractări, Vulcanizări și Reparații Auto · Non-Stop 24/7
+    </p>
+  </footer>
+
+  <!-- JavaScript minim: meniu mobil -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
